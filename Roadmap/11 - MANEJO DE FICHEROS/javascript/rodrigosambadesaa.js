@@ -1,0 +1,2 @@
+// Reto #11: crear, leer y borrar un fichero temporal.
+const fs=require('fs'); const p='/tmp/rodrigo-reto.txt'; fs.writeFileSync(p,'Rodrigo|32|JavaScript'); console.log(fs.readFileSync(p,'utf8')); fs.unlinkSync(p);
