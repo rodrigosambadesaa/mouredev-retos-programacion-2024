@@ -1,1 +1,16 @@
-name: Validate Kotlin\non:\n  push:\n    branches: ['reto-2024-04-kotlin']\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-java@v4\n        with:\n          distribution: temurin\n          java-version: '21'\n      - run: sudo apt-get update && sudo apt-get install -y kotlin\n      - run: kotlinc 'Roadmap/04 - CADENAS DE CARACTERES/kotlin/rodrigosambadesaa.kt' -include-runtime -d /tmp/program.jar\n      - run: java -jar /tmp/program.jar > /dev/null\n
+name: Validate Kotlin
+on:
+  push:
+    branches: ['reto-2024-04-kotlin']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: sudo apt-get update && sudo apt-get install -y kotlin
+      - run: kotlinc 'Roadmap/04 - CADENAS DE CARACTERES/kotlin/rodrigosambadesaa.kt' -include-runtime -d /tmp/program.jar
+      - run: java -jar /tmp/program.jar > /dev/null
