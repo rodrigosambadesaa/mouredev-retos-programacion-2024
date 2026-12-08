@@ -1,0 +1,14 @@
+name: Validate JavaScript
+on:
+  push:
+    branches: ['reto-2024-19-javascript']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                node-version: '22'
+            - run: node --check 'Roadmap/19 - ENUMERACIONES/javascript/rodrigosambadesaa.js'
+            - run: node 'Roadmap/19 - ENUMERACIONES/javascript/rodrigosambadesaa.js' > /dev/null
