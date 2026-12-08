@@ -1,0 +1,11 @@
+name: Validate C
+on:
+  push:
+    branches: ['reto-2024-25-c']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/25 - LOGS/c/rodrigosambadesaa.c' -o /tmp/program
+      - run: /tmp/program > /dev/null
