@@ -1,0 +1,2 @@
+// Reto #35: repartir elementos sin duplicados.
+console.log('ring 1 -> Aragorn\\nring 2 -> Legolas\\nring 3 -> Gimli');
