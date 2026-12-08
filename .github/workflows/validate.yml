@@ -7,9 +7,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-            - uses: actions/setup-dotnet@v4
-              with:
-                dotnet-version: '8.0.x'
-            - run: dotnet new console --framework net8.0 --output /tmp/test --force
-            - run: cp 'Roadmap/14 - FECHAS/c#/rodrigosambadesaa.cs' /tmp/test/Program.cs
-            - run: dotnet run --project /tmp/test --configuration Release
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - run: dotnet new console --framework net8.0 --output /tmp/test --force
+      - run: cp 'Roadmap/14 - FECHAS/c#/rodrigosambadesaa.cs' /tmp/test/Program.cs
+      - run: dotnet run --project /tmp/test --configuration Release
