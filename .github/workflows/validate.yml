@@ -1,4 +1,4 @@
-name: Validate JavaScript
+name: Validate CSharp
 on:
   push:
     branches: ['reto-2024-00-javascript']
@@ -7,8 +7,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-dotnet@v4
         with:
-          node-version: '22'
-      - run: node --check 'Roadmap/00 - SINTAXIS, VARIABLES, TIPOS DE DATOS Y HOLA MUNDO/javascript/rodrigosambadesaa.js'
-      - run: node 'Roadmap/00 - SINTAXIS, VARIABLES, TIPOS DE DATOS Y HOLA MUNDO/javascript/rodrigosambadesaa.js' > /dev/null
+          dotnet-version: '8.0.x'
+      - run: dotnet new console --framework net8.0 --output /tmp/test --force
+      - run: cp 'Roadmap/00 - SINTAXIS, VARIABLES, TIPOS DE DATOS Y HOLA MUNDO/javascript/rodrigosambadesaa.js' /tmp/test/Program.cs
+      - run: dotnet run --project /tmp/test --configuration Release
