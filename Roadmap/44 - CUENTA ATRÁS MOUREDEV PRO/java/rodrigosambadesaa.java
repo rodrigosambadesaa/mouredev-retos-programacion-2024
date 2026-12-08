@@ -1,0 +1,1 @@
+class rodrigosambadesaa { public static void main(String[] args) { System.out.println("countdown=3..0"); } }
