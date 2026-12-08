@@ -1,1 +1,14 @@
-name: Validate JavaScript\non:\n  push:\n    branches: ['reto-2024-02-javascript']\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-node@v4\n        with:\n          node-version: '22'\n      - run: node --check 'Roadmap/02 - FUNCIONES Y ALCANCE/javascript/rodrigosambadesaa.js'\n      - run: node 'Roadmap/02 - FUNCIONES Y ALCANCE/javascript/rodrigosambadesaa.js' > /dev/null\n
+name: Validate JavaScript
+on:
+  push:
+    branches: ['reto-2024-02-javascript']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check 'Roadmap/02 - FUNCIONES Y ALCANCE/javascript/rodrigosambadesaa.js'
+      - run: node 'Roadmap/02 - FUNCIONES Y ALCANCE/javascript/rodrigosambadesaa.js' > /dev/null
