@@ -1,0 +1,14 @@
+name: Validate Php
+on:
+  push:
+    branches: ['reto-2024-44-php']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - run: php -l 'Roadmap/44 - CUENTA ATRÁS MOUREDEV PRO/php/rodrigosambadesaa.php'
+      - run: php 'Roadmap/44 - CUENTA ATRÁS MOUREDEV PRO/php/rodrigosambadesaa.php' > /dev/null
