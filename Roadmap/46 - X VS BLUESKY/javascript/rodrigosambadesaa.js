@@ -1,0 +1,1 @@
+console.log('common-posts=2');
