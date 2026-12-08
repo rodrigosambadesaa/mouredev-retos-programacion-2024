@@ -1,0 +1,11 @@
+name: Validate C
+on:
+  push:
+    branches: ['reto-2024-49-c']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/49 - EL ALMACÉN DE PAPÁ NOEL/c/rodrigosambadesaa.c' -o /tmp/program
+      - run: /tmp/program > /dev/null
