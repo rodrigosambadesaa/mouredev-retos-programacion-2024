@@ -1,17 +1,16 @@
 <?php
-/** https://www.php.net/
- * Comentario de una línea.
- */
-/* Comentario de varias líneas. */
-
-const LANGUAGE = 'PHP';
 $text = 'Hola';
 $integerValue = 42;
 $decimalValue = 3.14;
-$characterValue = 'P';
 $booleanValue = true;
+$language = 'PHP';
 
-printf("%s%n", $text);
-printf("integer=%d float=%.2f char=%s bool=%s%n", $integerValue, $decimalValue,
-    $characterValue, $booleanValue ? 'true' : 'false');
-printf("¡Hola, %s!%n", LANGUAGE);
+echo $text . PHP_EOL;
+printf(
+    "integer=%d decimal=%.2f bool=%s language=%s%s",
+    $integerValue,
+    $decimalValue,
+    $booleanValue ? 'true' : 'false',
+    $language,
+    PHP_EOL
+);
