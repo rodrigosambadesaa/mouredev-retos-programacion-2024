@@ -11,5 +11,5 @@ jobs:
         with:
           dotnet-version: '8.0.x'
       - run: dotnet new console --framework net8.0 --output /tmp/test --force
-      - run: cp 'Roadmap/09 - HERENCIA/csharp/rodrigosambadesaa.cs' /tmp/test/Program.cs
+      - run: cp 'Roadmap/09 - HERENCIA/c#/rodrigosambadesaa.cs' /tmp/test/Program.cs
       - run: dotnet run --project /tmp/test --configuration Release
