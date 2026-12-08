@@ -1,0 +1,11 @@
+name: Validate C
+on:
+  push:
+    branches: ['reto-2024-04-c']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/04 - CADENAS DE CARACTERES/c/rodrigosambadesaa.c' -o /tmp/program
+      - run: /tmp/program > /dev/null
