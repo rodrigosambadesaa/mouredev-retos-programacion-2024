@@ -1,0 +1,14 @@
+name: Validate Javascript
+on:
+  push:
+    branches: ['reto-2024-37-javascript']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check 'Roadmap/37 - OASIS VS LINKIN PARK/javascript/rodrigosambadesaa.js'
+      - run: node 'Roadmap/37 - OASIS VS LINKIN PARK/javascript/rodrigosambadesaa.js' > /dev/null
