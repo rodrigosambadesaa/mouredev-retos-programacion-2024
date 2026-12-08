@@ -7,5 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-            - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/10 - EXCEPCIONES/c/rodrigosambadesaa.c' -o /tmp/program
-            - run: /tmp/program > /dev/null
+      - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/10 - EXCEPCIONES/c/rodrigosambadesaa.c' -o /tmp/program
+      - run: /tmp/program > /dev/null
