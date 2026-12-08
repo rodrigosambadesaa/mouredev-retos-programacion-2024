@@ -1,13 +1,2 @@
-fun main() {
-    // Reto #05: value/reference demonstration and a swap operation.
-    
-    
-    
-    
-    var a=1; var b=2; val tmp=a; a=b; b=tmp; println("$a $b")
-    
-    
-    
-    
-    
-}
+using System;
+class Program { static void Swap(ref int a, ref int b) { (a,b)=(b,a); } static void Main() { int a=1,b=2; Swap(ref a,ref b); Console.WriteLine($"{a} {b}"); } }
