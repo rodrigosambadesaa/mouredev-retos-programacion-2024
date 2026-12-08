@@ -1,0 +1,1 @@
+name: Validate C\non:\n  push:\n    branches: ['reto-2024-06-c']\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: gcc -std=c17 -Wall -Wextra -Werror 'Roadmap/06 - RECURSIVIDAD/c/rodrigosambadesaa.c' -o /tmp/program\n      - run: /tmp/program > /dev/null\n
