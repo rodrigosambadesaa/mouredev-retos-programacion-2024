@@ -1,0 +1,15 @@
+name: Validate Java
+on:
+  push:
+    branches: ['reto-2024-13-java']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+            - uses: actions/setup-java@v4
+              with:
+                distribution: temurin
+                java-version: '21'
+            - run: javac 'Roadmap/13 - PRUEBAS UNITARIAS/java/rodrigosambadesaa.java'
+            - run: java -cp "$(dirname 'Roadmap/13 - PRUEBAS UNITARIAS/java/rodrigosambadesaa.java')" rodrigosambadesaa > /dev/null
