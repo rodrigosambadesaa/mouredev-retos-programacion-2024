@@ -1,13 +1,3 @@
-fun main() {
-    // Reto #07: a stack and queue demonstration.
-    
-    
-    
-    
-    
-    
-    val stack=java.util.ArrayDeque<Int>(); stack.push(1); val queue=java.util.ArrayDeque<Int>(); queue.add(2); println("${stack.pop()} ${queue.remove()}")
-    
-    
-    
-}
+using System;
+using System.Collections.Generic;
+class Program { static void Main() { var stack=new Stack<int>(); stack.Push(1); var queue=new Queue<int>(); queue.Enqueue(2); Console.WriteLine($"{stack.Pop()} {queue.Dequeue()}"); } }
