@@ -1,0 +1,14 @@
+name: Validate Php
+on:
+  push:
+    branches: ['reto-2024-41-php']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - run: php -l 'Roadmap/41 - CAMISETA RAR/php/rodrigosambadesaa.php'
+      - run: php 'Roadmap/41 - CAMISETA RAR/php/rodrigosambadesaa.php' > /dev/null
