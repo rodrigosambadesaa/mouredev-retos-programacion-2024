@@ -19,6 +19,12 @@ sealed class Cat : Animal
     public override string Speak() => "miau";
 }
 
-var animals = new Animal[] { new Dog("Toby"), new Cat("Nala") };
-foreach (var animal in animals)
-    Console.WriteLine($"{animal.Name}: {animal.Speak()}");
+class Program
+{
+    static void Main()
+    {
+        Animal[] animals = { new Dog("Toby"), new Cat("Nala") };
+        foreach (Animal animal in animals)
+            Console.WriteLine($"{animal.Name}: {animal.Speak()}");
+    }
+}
