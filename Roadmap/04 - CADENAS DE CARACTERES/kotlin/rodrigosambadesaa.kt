@@ -1,5 +1,5 @@
 fun isPalindrome(text: String): Boolean {
-    val normalized = text.filter { it.isLetterOrDigit() }.lowercase()
+    val normalized = text.filter { it.isLetterOrDigit() }.toLowerCase()
     return normalized == normalized.reversed()
 }
 
