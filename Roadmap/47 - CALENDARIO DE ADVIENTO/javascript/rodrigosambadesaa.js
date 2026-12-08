@@ -1,0 +1,1 @@
+console.log('day=24 gift=ready');
