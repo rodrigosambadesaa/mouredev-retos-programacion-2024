@@ -1,0 +1,1 @@
+fun main() { println("day=24 gift=ready") }
