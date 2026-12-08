@@ -1,1 +1,15 @@
-name: Validate CSharp\non:\n  push:\n    branches: ['reto-2024-09-csharp']\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-dotnet@v4\n        with:\n          dotnet-version: '8.0.x'\n      - run: dotnet new console --framework net8.0 --output /tmp/test --force\n      - run: cp 'Roadmap/09 - HERENCIA/csharp/rodrigosambadesaa.cs' /tmp/test/Program.cs\n      - run: dotnet run --project /tmp/test --configuration Release\n
+name: Validate CSharp
+on:
+  push:
+    branches: ['reto-2024-09-csharp']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - run: dotnet new console --framework net8.0 --output /tmp/test --force
+      - run: cp 'Roadmap/09 - HERENCIA/csharp/rodrigosambadesaa.cs' /tmp/test/Program.cs
+      - run: dotnet run --project /tmp/test --configuration Release
